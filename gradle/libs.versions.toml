@@ -1,5 +1,5 @@
 [versions]
-minestom = "2026.10.07-26.2"
+minestom = "2026.12.17a-26.4.1"
 lombok = "9.8.3"
 shadow = "9.6.1"
 slf4j = "2.0.20"
